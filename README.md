@@ -2,7 +2,7 @@
 
 Python client for the [Proxies.Vision](https://proxies.vision/?utm_source=github&utm_medium=sdk&utm_campaign=python) API. Build residential proxy lists, check and buy bandwidth, and run your own proxy shop with sub-users.
 
-No dependencies. Python 3.9 or newer.
+No dependencies. Python 3.10 or newer.
 
 ## Install
 

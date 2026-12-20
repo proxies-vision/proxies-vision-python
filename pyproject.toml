@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Python client for the Proxies.Vision API: residential proxy lists, bandwidth, crypto top-ups and reseller sub-users."
 readme = "README.md"
 license = "MIT"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = []
 keywords = ["proxy", "residential-proxies", "rotating-proxy", "socks5", "web-scraping", "reseller", "api-client"]
 classifiers = [
