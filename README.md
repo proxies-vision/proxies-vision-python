@@ -26,6 +26,8 @@ pv = ProxiesVision()  # reads PV_API_KEY
 pv.generate(country="DE")                           # a new IP on every connection
 pv.generate(10, country="US", city="New York")      # ten URLs in one city
 pv.generate(5, country="US", sticky_minutes=30)     # five IPs, each kept for 30 minutes
+pv.generate(country="US", state="Texas")            # one state
+pv.generate(country="US", zip_code="10001")         # one ZIP code
 pv.generate(country="DE", asn=3320)                 # one network
 pv.generate(country="FR", protocol="socks5")
 ```

@@ -81,12 +81,15 @@ class ProxiesVision:
         *,
         country: Optional[str] = None,
         city: Optional[str] = None,
+        state: Optional[str] = None,
+        zip_code: Optional[str] = None,
         asn: Optional[str] = None,
         sticky_minutes: Optional[int] = None,
         protocol: str = "http",
     ) -> list:
         """Ready proxy URLs. Rotating by default; `sticky_minutes` (3 to 1440)
-        gives every URL its own IP for that long. `asn` needs a `country`."""
+        gives every URL its own IP for that long. Everything else needs a
+        `country`; use either a city, a state or a ZIP code."""
         body: dict = {
             "count": count,
             "protocol": protocol,
@@ -94,7 +97,7 @@ class ProxiesVision:
         }
         if sticky_minutes is not None:
             body["session_minutes"] = sticky_minutes
-        for name, value in (("country", country), ("city", city), ("asn", asn)):
+        for name, value in (("country", country), ("city", city), ("state", state), ("zip", zip_code), ("asn", asn)):
             if value is not None:
                 body[name] = str(value)
         return self._request("POST", "/api/proxies/generate", body)["proxies"]

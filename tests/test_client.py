@@ -61,6 +61,8 @@ def test_generate(api):
     assert seen[1][2] == {
         "count": 5, "protocol": "socks5", "session_type": "sticky", "session_minutes": 30, "country": "US", "asn": "7922",
     }
+    pv.generate(country="US", zip_code=10001)
+    assert seen[2][2]["zip"] == "10001"
 
 
 def test_reseller(api):
