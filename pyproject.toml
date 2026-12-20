@@ -1,0 +1,26 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "proxies-vision"
+version = "0.1.0"
+description = "Python client for the Proxies.Vision API: residential proxy lists, bandwidth, crypto top-ups and reseller sub-users."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["proxy", "residential-proxies", "rotating-proxy", "socks5", "web-scraping", "reseller", "api-client"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Internet :: Proxy Servers",
+  "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://proxies.vision"
+Documentation = "https://proxies.vision/docs"
+Source = "https://github.com/proxies-vision/proxies-vision-python"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/proxies_vision"]
